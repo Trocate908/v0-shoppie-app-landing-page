@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation"
 import { cn } from "@/lib/utils"
 import {
   LayoutDashboard, Users, Store, Package, Flag, Lightbulb, Bell, Megaphone,
-  BarChart2, Settings, ClipboardList, Shield, LogOut, Menu, X, Database,
+  BarChart2, Settings, ClipboardList, Shield, LogOut, Menu, X, Database, Smartphone,
 } from "lucide-react"
 import { useState, useEffect } from "react"
 import { createClient } from "@/lib/supabase/client"
@@ -21,6 +21,7 @@ const nav = [
   { href: "/admin/notifications", label: "Notifications", icon: Bell },
   { href: "/admin/announcements", label: "Announcements", icon: Megaphone },
   { href: "/admin/analytics", label: "Analytics", icon: BarChart2 },
+  { href: "/admin/app-releases", label: "App Updates", icon: Smartphone },
   { href: "/admin/audit-logs", label: "Audit Logs", icon: ClipboardList },
   { href: "/admin/settings", label: "Settings", icon: Settings },
   { href: "/admin/setup", label: "DB Setup", icon: Database },
