@@ -1,6 +1,6 @@
 -- In-app updates for the ShoppieApp mobile client.
 -- Admins publish a release (APK + version metadata) from /admin/app-releases and the
--- mobile app calls GET /api/app/version to find out whether it must update.
+-- mobile app calls GET /api/app/version to find out whether it must update or not.
 
 create table if not exists public.app_releases (
   id uuid primary key default gen_random_uuid(),
