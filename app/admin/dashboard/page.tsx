@@ -156,6 +156,7 @@ export default function AdminDashboard() {
             { href: "/admin/reports", label: "View Reports", icon: "🚨" },
             { href: "/admin/notifications", label: "Send Push", icon: "🔔" },
             { href: "/admin/announcements", label: "Announcements", icon: "📢" },
+            { href: "/admin/app-releases", label: "App Updates", icon: "📲" },
             { href: "/admin/analytics", label: "Analytics", icon: "📊" },
             { href: "/admin/audit-logs", label: "Audit Logs", icon: "📋" },
             { href: "/admin/settings", label: "Settings", icon: "⚙️" },
